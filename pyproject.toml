@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "trishula-pinchtab"
+version = "1.0.0"
+description = "Token-efficient DOM reference parser and CDP automation engine for AI browser agents."
+authors = [{name = "Trishula Software", email = "trishulasoftware@gmail.com"}]
+license = {text = "MIT"}
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "beautifulsoup4>=4.12.0"
+]
